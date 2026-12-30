@@ -1,8 +1,1511 @@
 {
-  "updatedAt": "2026-12-30T12:33:15.204161+09:00",
-  "baseDate": "2026-12-29",
-  "prevDate": "2026-12-28",
+  "updatedAt": "2026-12-30T15:35:50.136735+09:00",
+  "baseDate": "2026-12-30",
+  "prevDate": "2026-12-29",
   "rates": {
+    "AED": {
+      "hana": {
+        "code": "AED",
+        "country": "아랍에미리트공화국",
+        "unit": 1,
+        "rawTitle": "아랍에미리트공화국 AED",
+        "baseRate": 362.94,
+        "cashBuy": 382.9,
+        "cashSell": 337.9,
+        "send": 366.56,
+        "receive": 359.32,
+        "usConvertRate": 0.2723
+      },
+      "kb": {
+        "code": "AED",
+        "country": "아랍에미리트",
+        "unit": 1,
+        "rawTitle": "아랍에미리트(디르함)",
+        "baseRate": 362.92,
+        "cashBuy": 381.06,
+        "cashSell": 337.52,
+        "send": 366.54,
+        "receive": 359.3,
+        "usConvertRate": 0.2723
+      }
+    },
+    "ARS": {
+      "hana": null,
+      "kb": {
+        "code": "ARS",
+        "country": "아르헨티나",
+        "unit": 1,
+        "rawTitle": "아르헨티나(페소)",
+        "baseRate": 0.82,
+        "cashBuy": 0.82,
+        "cashSell": 0.82,
+        "send": 0.82,
+        "receive": 0.82,
+        "usConvertRate": 0.0006
+      }
+    },
+    "AUD": {
+      "hana": {
+        "code": "AUD",
+        "country": "호주",
+        "unit": 1,
+        "rawTitle": "호주 AUD",
+        "baseRate": 865.25,
+        "cashBuy": 882.29,
+        "cashSell": 848.21,
+        "send": 873.9,
+        "receive": 856.6,
+        "usConvertRate": 0.6491
+      },
+      "kb": {
+        "code": "AUD",
+        "country": "호주",
+        "unit": 1,
+        "rawTitle": "호주(달러)",
+        "baseRate": 865.25,
+        "cashBuy": 882.46,
+        "cashSell": 848.04,
+        "send": 873.9,
+        "receive": 856.6,
+        "usConvertRate": 0.6491
+      }
+    },
+    "BDT": {
+      "hana": {
+        "code": "BDT",
+        "country": "방글라데시",
+        "unit": 1,
+        "rawTitle": "방글라데시 BDT",
+        "baseRate": 10.65,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 10.77,
+        "receive": 10.53,
+        "usConvertRate": 0.008
+      },
+      "kb": {
+        "code": "BDT",
+        "country": "방글라데시",
+        "unit": 1,
+        "rawTitle": "방글라데시(타카)",
+        "baseRate": 10.65,
+        "cashBuy": 11.5,
+        "cashSell": 9.8,
+        "send": 10.75,
+        "receive": 10.55,
+        "usConvertRate": 0.008
+      }
+    },
+    "BHD": {
+      "hana": {
+        "code": "BHD",
+        "country": "바레인",
+        "unit": 1,
+        "rawTitle": "바레인 BHD",
+        "baseRate": 3535.34,
+        "cashBuy": 3761.6,
+        "cashSell": 3252.52,
+        "send": 3570.69,
+        "receive": 3499.99,
+        "usConvertRate": 2.6522
+      },
+      "kb": {
+        "code": "BHD",
+        "country": "바레인",
+        "unit": 1,
+        "rawTitle": "바레인(디나르)",
+        "baseRate": 3535.34,
+        "cashBuy": 3747.46,
+        "cashSell": 3252.52,
+        "send": 3570.69,
+        "receive": 3499.99,
+        "usConvertRate": 2.6522
+      }
+    },
+    "BND": {
+      "hana": {
+        "code": "BND",
+        "country": "브루나이",
+        "unit": 1,
+        "rawTitle": "브루나이 BND",
+        "baseRate": 1024.91,
+        "cashBuy": 1065.9,
+        "cashSell": 963.42,
+        "send": 1037.2,
+        "receive": 1012.62,
+        "usConvertRate": 0.7689
+      },
+      "kb": {
+        "code": "BND",
+        "country": "브루나이",
+        "unit": 1,
+        "rawTitle": "브루나이(달러)",
+        "baseRate": 1024.87,
+        "cashBuy": 1065.86,
+        "cashSell": 963.38,
+        "send": 1035.11,
+        "receive": 1014.63,
+        "usConvertRate": 0.7688
+      }
+    },
+    "BRL": {
+      "hana": {
+        "code": "BRL",
+        "country": "브라질",
+        "unit": 1,
+        "rawTitle": "브라질 BRL",
+        "baseRate": 234.93,
+        "cashBuy": 258.89,
+        "cashSell": 211.44,
+        "send": 237.74,
+        "receive": 232.12,
+        "usConvertRate": 0.1762
+      },
+      "kb": {
+        "code": "BRL",
+        "country": "브라질",
+        "unit": 1,
+        "rawTitle": "브라질(레알)",
+        "baseRate": 234.93,
+        "cashBuy": 253.72,
+        "cashSell": 216.14,
+        "send": 234.93,
+        "receive": 234.93,
+        "usConvertRate": 0.1762
+      }
+    },
+    "CAD": {
+      "hana": {
+        "code": "CAD",
+        "country": "캐나다",
+        "unit": 1,
+        "rawTitle": "캐나다 CAD",
+        "baseRate": 924.31,
+        "cashBuy": 942.51,
+        "cashSell": 906.11,
+        "send": 933.55,
+        "receive": 915.07,
+        "usConvertRate": 0.6934
+      },
+      "kb": {
+        "code": "CAD",
+        "country": "캐나다",
+        "unit": 1,
+        "rawTitle": "캐나다(달러)",
+        "baseRate": 924.35,
+        "cashBuy": 942.74,
+        "cashSell": 905.96,
+        "send": 933.59,
+        "receive": 915.11,
+        "usConvertRate": 0.6934
+      }
+    },
+    "CHF": {
+      "hana": {
+        "code": "CHF",
+        "country": "스위스",
+        "unit": 1,
+        "rawTitle": "스위스 CHF",
+        "baseRate": 1537.04,
+        "cashBuy": 1567.31,
+        "cashSell": 1506.77,
+        "send": 1552.41,
+        "receive": 1521.67,
+        "usConvertRate": 1.1531
+      },
+      "kb": {
+        "code": "CHF",
+        "country": "스위스",
+        "unit": 1,
+        "rawTitle": "스위스(프랑)",
+        "baseRate": 1537.13,
+        "cashBuy": 1567.71,
+        "cashSell": 1506.55,
+        "send": 1552.5,
+        "receive": 1521.76,
+        "usConvertRate": 1.1531
+      }
+    },
+    "CLP": {
+      "hana": {
+        "code": "CLP",
+        "country": "칠레",
+        "unit": 1,
+        "rawTitle": "칠레 CLP",
+        "baseRate": 1.3,
+        "cashBuy": 1.43,
+        "cashSell": 1.17,
+        "send": 1.31,
+        "receive": 1.29,
+        "usConvertRate": 0.001
+      },
+      "kb": {
+        "code": "CLP",
+        "country": "칠레",
+        "unit": 1,
+        "rawTitle": "칠레(페소)",
+        "baseRate": 1.3,
+        "cashBuy": 1.3,
+        "cashSell": 1.3,
+        "send": 1.31,
+        "receive": 1.29,
+        "usConvertRate": 0.001
+      }
+    },
+    "CNY": {
+      "hana": {
+        "code": "CNY",
+        "country": "중국",
+        "unit": 1,
+        "rawTitle": "중국 CNY",
+        "baseRate": 200.07,
+        "cashBuy": 210.07,
+        "cashSell": 190.07,
+        "send": 202.07,
+        "receive": 198.07,
+        "usConvertRate": 0.1501
+      },
+      "kb": {
+        "code": "CNY",
+        "country": "중국",
+        "unit": 1,
+        "rawTitle": "중국(위안)",
+        "baseRate": 200.08,
+        "cashBuy": 212.08,
+        "cashSell": 190.08,
+        "send": 202.08,
+        "receive": 198.08,
+        "usConvertRate": 0.1501
+      }
+    },
+    "COP": {
+      "hana": {
+        "code": "COP",
+        "country": "콜롬비아",
+        "unit": 1,
+        "rawTitle": "콜롬비아 COP",
+        "baseRate": 0.39,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.39,
+        "receive": 0.39,
+        "usConvertRate": 0.0003
+      },
+      "kb": {
+        "code": "COP",
+        "country": "콜롬비아",
+        "unit": 1,
+        "rawTitle": "콜롬비아(페소)",
+        "baseRate": 0.39,
+        "cashBuy": 0.39,
+        "cashSell": 0.39,
+        "send": 0.39,
+        "receive": 0.39,
+        "usConvertRate": 0.0003
+      }
+    },
+    "CZK": {
+      "hana": {
+        "code": "CZK",
+        "country": "체코",
+        "unit": 1,
+        "rawTitle": "체코 CZK",
+        "baseRate": 57.85,
+        "cashBuy": 62.76,
+        "cashSell": 52.65,
+        "send": 58.48,
+        "receive": 57.22,
+        "usConvertRate": 0.0434
+      },
+      "kb": {
+        "code": "CZK",
+        "country": "체코",
+        "unit": 1,
+        "rawTitle": "체코(코루나)",
+        "baseRate": 57.8,
+        "cashBuy": 61.84,
+        "cashSell": 52.6,
+        "send": 58.37,
+        "receive": 57.23,
+        "usConvertRate": 0.0434
+      }
+    },
+    "DKK": {
+      "hana": {
+        "code": "DKK",
+        "country": "덴마크",
+        "unit": 1,
+        "rawTitle": "덴마크 DKK",
+        "baseRate": 189.47,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 191.36,
+        "receive": 187.58,
+        "usConvertRate": 0.1421
+      },
+      "kb": {
+        "code": "DKK",
+        "country": "덴마크",
+        "unit": 1,
+        "rawTitle": "덴마크(크로네)",
+        "baseRate": 189.47,
+        "cashBuy": 194.2,
+        "cashSell": 184.74,
+        "send": 191.36,
+        "receive": 187.58,
+        "usConvertRate": 0.1421
+      }
+    },
+    "DZD": {
+      "hana": {
+        "code": "DZD",
+        "country": "알제리",
+        "unit": 1,
+        "rawTitle": "알제리 DZD",
+        "baseRate": 9.5,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 9.61,
+        "receive": 9.39,
+        "usConvertRate": 0.0071
+      },
+      "kb": null
+    },
+    "EGP": {
+      "hana": {
+        "code": "EGP",
+        "country": "이집트",
+        "unit": 1,
+        "rawTitle": "이집트 EGP",
+        "baseRate": 24.79,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 25.08,
+        "receive": 24.5,
+        "usConvertRate": 0.0186
+      },
+      "kb": {
+        "code": "EGP",
+        "country": "이집트",
+        "unit": 1,
+        "rawTitle": "이집트(파운드)",
+        "baseRate": 24.78,
+        "cashBuy": 26.76,
+        "cashSell": 23.05,
+        "send": 25.02,
+        "receive": 24.54,
+        "usConvertRate": 0.0186
+      }
+    },
+    "ETB": {
+      "hana": {
+        "code": "ETB",
+        "country": "에티오피아",
+        "unit": 1,
+        "rawTitle": "에티오피아 ETB",
+        "baseRate": 8.23,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 8.32,
+        "receive": 8.14,
+        "usConvertRate": 0.0062
+      },
+      "kb": {
+        "code": "ETB",
+        "country": "에티오피아",
+        "unit": 1,
+        "rawTitle": "에티오피아(비르)",
+        "baseRate": 8.23,
+        "cashBuy": 8.23,
+        "cashSell": 8.23,
+        "send": 8.31,
+        "receive": 8.15,
+        "usConvertRate": 0.0062
+      }
+    },
+    "EUR": {
+      "hana": {
+        "code": "EUR",
+        "country": "유럽연합",
+        "unit": 1,
+        "rawTitle": "유로 EUR",
+        "baseRate": 1416.45,
+        "cashBuy": 1444.63,
+        "cashSell": 1388.27,
+        "send": 1430.61,
+        "receive": 1402.29,
+        "usConvertRate": 1.0626
+      },
+      "kb": {
+        "code": "EUR",
+        "country": "유럽연합",
+        "unit": 1,
+        "rawTitle": "유럽연합(유로)",
+        "baseRate": 1416.31,
+        "cashBuy": 1444.35,
+        "cashSell": 1388.27,
+        "send": 1430.47,
+        "receive": 1402.15,
+        "usConvertRate": 1.0625
+      }
+    },
+    "FJD": {
+      "hana": {
+        "code": "FJD",
+        "country": "피지",
+        "unit": 1,
+        "rawTitle": "피지 FJD",
+        "baseRate": 573.52,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 580.4,
+        "receive": 566.64,
+        "usConvertRate": 0.4302
+      },
+      "kb": {
+        "code": "FJD",
+        "country": "피지",
+        "unit": 1,
+        "rawTitle": "피지(달러)",
+        "baseRate": 573.52,
+        "cashBuy": 573.52,
+        "cashSell": 573.52,
+        "send": 579.25,
+        "receive": 567.79,
+        "usConvertRate": 0.4302
+      }
+    },
+    "GBP": {
+      "hana": {
+        "code": "GBP",
+        "country": "영국",
+        "unit": 1,
+        "rawTitle": "영국 GBP",
+        "baseRate": 1696.78,
+        "cashBuy": 1730.2,
+        "cashSell": 1663.36,
+        "send": 1713.74,
+        "receive": 1679.82,
+        "usConvertRate": 1.2729
+      },
+      "kb": {
+        "code": "GBP",
+        "country": "영국",
+        "unit": 1,
+        "rawTitle": "영국(파운드)",
+        "baseRate": 1696.64,
+        "cashBuy": 1730.4,
+        "cashSell": 1662.88,
+        "send": 1713.6,
+        "receive": 1679.68,
+        "usConvertRate": 1.2728
+      }
+    },
+    "HKD": {
+      "hana": {
+        "code": "HKD",
+        "country": "홍콩",
+        "unit": 1,
+        "rawTitle": "홍콩 HKD",
+        "baseRate": 170.0,
+        "cashBuy": 173.34,
+        "cashSell": 166.66,
+        "send": 171.7,
+        "receive": 168.3,
+        "usConvertRate": 0.1275
+      },
+      "kb": {
+        "code": "HKD",
+        "country": "홍콩",
+        "unit": 1,
+        "rawTitle": "홍콩(달러)",
+        "baseRate": 170.0,
+        "cashBuy": 173.38,
+        "cashSell": 166.62,
+        "send": 171.7,
+        "receive": 168.3,
+        "usConvertRate": 0.1275
+      }
+    },
+    "HUF": {
+      "hana": {
+        "code": "HUF",
+        "country": "헝가리",
+        "unit": 1,
+        "rawTitle": "헝가리 HUF",
+        "baseRate": 3.88,
+        "cashBuy": 4.24,
+        "cashSell": 3.57,
+        "send": 3.92,
+        "receive": 3.84,
+        "usConvertRate": 0.0029
+      },
+      "kb": {
+        "code": "HUF",
+        "country": "헝가리",
+        "unit": 1,
+        "rawTitle": "헝가리(포린트)",
+        "baseRate": 3.89,
+        "cashBuy": 4.2,
+        "cashSell": 3.58,
+        "send": 3.92,
+        "receive": 3.86,
+        "usConvertRate": 0.0029
+      }
+    },
+    "IDR": {
+      "hana": {
+        "code": "IDR",
+        "country": "인도네시아",
+        "unit": 100,
+        "rawTitle": "인도네시아 IDR (100)",
+        "baseRate": 7.21,
+        "cashBuy": 7.93,
+        "cashSell": 6.49,
+        "send": 7.28,
+        "receive": 7.14,
+        "usConvertRate": 0.0054
+      },
+      "kb": {
+        "code": "IDR",
+        "country": "인도네시아",
+        "unit": 100,
+        "rawTitle": "인도네시아(100루피아)",
+        "baseRate": 7.21,
+        "cashBuy": 7.78,
+        "cashSell": 6.42,
+        "send": 7.28,
+        "receive": 7.14,
+        "usConvertRate": 0.0054
+      }
+    },
+    "ILS": {
+      "hana": {
+        "code": "ILS",
+        "country": "이스라엘",
+        "unit": 1,
+        "rawTitle": "이스라엘 ILS",
+        "baseRate": 402.29,
+        "cashBuy": 442.51,
+        "cashSell": 370.11,
+        "send": 407.11,
+        "receive": 397.47,
+        "usConvertRate": 0.3018
+      },
+      "kb": {
+        "code": "ILS",
+        "country": "이스라엘",
+        "unit": 1,
+        "rawTitle": "이스라엘(셰켈)",
+        "baseRate": 401.81,
+        "cashBuy": 433.95,
+        "cashSell": 369.67,
+        "send": 405.82,
+        "receive": 397.8,
+        "usConvertRate": 0.3014
+      }
+    },
+    "INR": {
+      "hana": {
+        "code": "INR",
+        "country": "인도",
+        "unit": 1,
+        "rawTitle": "인도 INR",
+        "baseRate": 14.23,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 14.39,
+        "receive": 14.07,
+        "usConvertRate": 0.0107
+      },
+      "kb": {
+        "code": "INR",
+        "country": "인도",
+        "unit": 1,
+        "rawTitle": "인도(루피)",
+        "baseRate": 14.25,
+        "cashBuy": 15.53,
+        "cashSell": 12.97,
+        "send": 14.39,
+        "receive": 14.11,
+        "usConvertRate": 0.0107
+      }
+    },
+    "JOD": {
+      "hana": {
+        "code": "JOD",
+        "country": "요르단",
+        "unit": 1,
+        "rawTitle": "요르단 JOD",
+        "baseRate": 1880.11,
+        "cashBuy": 2047.43,
+        "cashSell": 1729.71,
+        "send": 1902.67,
+        "receive": 1857.55,
+        "usConvertRate": 1.4104
+      },
+      "kb": {
+        "code": "JOD",
+        "country": "요르단",
+        "unit": 1,
+        "rawTitle": "요르단(디나르)",
+        "baseRate": 1880.11,
+        "cashBuy": 1955.31,
+        "cashSell": 1729.71,
+        "send": 1898.91,
+        "receive": 1861.31,
+        "usConvertRate": 1.4104
+      }
+    },
+    "JPY": {
+      "hana": {
+        "code": "JPY",
+        "country": "일본",
+        "unit": 100,
+        "rawTitle": "일본 JPY (100)",
+        "baseRate": 820.74,
+        "cashBuy": 835.1,
+        "cashSell": 806.38,
+        "send": 828.78,
+        "receive": 812.7,
+        "usConvertRate": 0.6157
+      },
+      "kb": {
+        "code": "JPY",
+        "country": "일본",
+        "unit": 100,
+        "rawTitle": "일본(100엔)",
+        "baseRate": 820.71,
+        "cashBuy": 835.07,
+        "cashSell": 806.35,
+        "send": 828.67,
+        "receive": 812.75,
+        "usConvertRate": 0.6157
+      }
+    },
+    "KES": {
+      "hana": {
+        "code": "KES",
+        "country": "케냐",
+        "unit": 1,
+        "rawTitle": "케냐 KES",
+        "baseRate": 10.25,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 10.37,
+        "receive": 10.13,
+        "usConvertRate": 0.0077
+      },
+      "kb": {
+        "code": "KES",
+        "country": "케냐",
+        "unit": 1,
+        "rawTitle": "케냐(실링)",
+        "baseRate": 10.25,
+        "cashBuy": 10.25,
+        "cashSell": 10.25,
+        "send": 10.35,
+        "receive": 10.15,
+        "usConvertRate": 0.0077
+      }
+    },
+    "KHR": {
+      "hana": {
+        "code": "KHR",
+        "country": "캄보디아",
+        "unit": 1,
+        "rawTitle": "캄보디아 KHR",
+        "baseRate": 0.33,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.33,
+        "receive": 0.33,
+        "usConvertRate": 0.0002
+      },
+      "kb": {
+        "code": "KHR",
+        "country": "캄보디아",
+        "unit": 1,
+        "rawTitle": "캄보디아(리엘)",
+        "baseRate": 0.33,
+        "cashBuy": 0.33,
+        "cashSell": 0.33,
+        "send": 0.33,
+        "receive": 0.33,
+        "usConvertRate": 0.0002
+      }
+    },
+    "KWD": {
+      "hana": {
+        "code": "KWD",
+        "country": "쿠웨이트",
+        "unit": 1,
+        "rawTitle": "쿠웨이트 KWD",
+        "baseRate": 4251.32,
+        "cashBuy": 4527.65,
+        "cashSell": 3911.22,
+        "send": 4293.83,
+        "receive": 4208.81,
+        "usConvertRate": 3.1893
+      },
+      "kb": {
+        "code": "KWD",
+        "country": "쿠웨이트",
+        "unit": 1,
+        "rawTitle": "쿠웨이트(디나르)",
+        "baseRate": 4297.23,
+        "cashBuy": 4555.06,
+        "cashSell": 3953.46,
+        "send": 4340.2,
+        "receive": 4254.26,
+        "usConvertRate": 3.2237
+      }
+    },
+    "KZT": {
+      "hana": {
+        "code": "KZT",
+        "country": "카자흐스탄",
+        "unit": 1,
+        "rawTitle": "카자흐스탄 KZT",
+        "baseRate": 2.95,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 2.98,
+        "receive": 2.92,
+        "usConvertRate": 0.0022
+      },
+      "kb": {
+        "code": "KZT",
+        "country": "카자흐스탄",
+        "unit": 1,
+        "rawTitle": "카자흐스탄(텡게)",
+        "baseRate": 2.95,
+        "cashBuy": 3.3,
+        "cashSell": 2.6,
+        "send": 2.97,
+        "receive": 2.93,
+        "usConvertRate": 0.0022
+      }
+    },
+    "LKR": {
+      "hana": {
+        "code": "LKR",
+        "country": "스리랑카",
+        "unit": 1,
+        "rawTitle": "스리랑카 LKR",
+        "baseRate": 3.99,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 4.03,
+        "receive": 3.95,
+        "usConvertRate": 0.003
+      },
+      "kb": {
+        "code": "LKR",
+        "country": "스리랑카",
+        "unit": 1,
+        "rawTitle": "스리랑카(루피)",
+        "baseRate": 3.99,
+        "cashBuy": 3.99,
+        "cashSell": 3.99,
+        "send": 4.02,
+        "receive": 3.96,
+        "usConvertRate": 0.003
+      }
+    },
+    "LYD": {
+      "hana": {
+        "code": "LYD",
+        "country": "리비아",
+        "unit": 1,
+        "rawTitle": "리비아 LYD",
+        "baseRate": 203.57,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 206.01,
+        "receive": 201.13,
+        "usConvertRate": 0.1527
+      },
+      "kb": {
+        "code": "LYD",
+        "country": "리비아",
+        "unit": 1,
+        "rawTitle": "리비아(디나르)",
+        "baseRate": 203.57,
+        "cashBuy": 203.57,
+        "cashSell": 203.57,
+        "send": 205.6,
+        "receive": 201.54,
+        "usConvertRate": 0.1527
+      }
+    },
+    "MMK": {
+      "hana": {
+        "code": "MMK",
+        "country": "미얀마",
+        "unit": 1,
+        "rawTitle": "미얀마 MMK",
+        "baseRate": 0.63,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.63,
+        "receive": 0.63,
+        "usConvertRate": 0.0005
+      },
+      "kb": {
+        "code": "MMK",
+        "country": "미얀마",
+        "unit": 1,
+        "rawTitle": "미얀마(짯)",
+        "baseRate": 0.63,
+        "cashBuy": 0.63,
+        "cashSell": 0.63,
+        "send": 0.63,
+        "receive": 0.63,
+        "usConvertRate": 0.0005
+      }
+    },
+    "MNT": {
+      "hana": {
+        "code": "MNT",
+        "country": "몽골",
+        "unit": 1,
+        "rawTitle": "몽골 MNT",
+        "baseRate": 0.37,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.37,
+        "receive": 0.37,
+        "usConvertRate": 0.0003
+      },
+      "kb": {
+        "code": "MNT",
+        "country": "몽골",
+        "unit": 1,
+        "rawTitle": "몽골(투그릭)",
+        "baseRate": 0.37,
+        "cashBuy": null,
+        "cashSell": null,
+        "send": null,
+        "receive": null,
+        "usConvertRate": 0.0003
+      }
+    },
+    "MOP": {
+      "hana": {
+        "code": "MOP",
+        "country": "마카오",
+        "unit": 1,
+        "rawTitle": "마카오 MOP",
+        "baseRate": 164.91,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 166.88,
+        "receive": 162.94,
+        "usConvertRate": 0.1237
+      },
+      "kb": {
+        "code": "MOP",
+        "country": "마카오",
+        "unit": 1,
+        "rawTitle": "마카오(파타카)",
+        "baseRate": 165.07,
+        "cashBuy": 165.07,
+        "cashSell": 165.07,
+        "send": 166.72,
+        "receive": 163.42,
+        "usConvertRate": 0.1238
+      }
+    },
+    "MXN": {
+      "hana": {
+        "code": "MXN",
+        "country": "멕시코",
+        "unit": 1,
+        "rawTitle": "멕시코 MXN",
+        "baseRate": 66.91,
+        "cashBuy": 73.93,
+        "cashSell": 59.89,
+        "send": 67.57,
+        "receive": 66.25,
+        "usConvertRate": 0.0502
+      },
+      "kb": {
+        "code": "MXN",
+        "country": "멕시코",
+        "unit": 1,
+        "rawTitle": "멕시코(페소)",
+        "baseRate": 66.96,
+        "cashBuy": 72.31,
+        "cashSell": 61.61,
+        "send": 67.62,
+        "receive": 66.3,
+        "usConvertRate": 0.0502
+      }
+    },
+    "MYR": {
+      "hana": {
+        "code": "MYR",
+        "country": "말레이시아",
+        "unit": 1,
+        "rawTitle": "말레이시아 MYR",
+        "baseRate": 320.63,
+        "cashBuy": 344.35,
+        "cashSell": 296.91,
+        "send": 323.83,
+        "receive": 317.43,
+        "usConvertRate": 0.2405
+      },
+      "kb": {
+        "code": "MYR",
+        "country": "말레이시아",
+        "unit": 1,
+        "rawTitle": "말레이시아(링깃)",
+        "baseRate": 320.63,
+        "cashBuy": 339.86,
+        "cashSell": 294.98,
+        "send": 323.83,
+        "receive": 317.43,
+        "usConvertRate": 0.2405
+      }
+    },
+    "NOK": {
+      "hana": {
+        "code": "NOK",
+        "country": "노르웨이",
+        "unit": 1,
+        "rawTitle": "노르웨이 NOK",
+        "baseRate": 133.16,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 134.49,
+        "receive": 131.83,
+        "usConvertRate": 0.0999
+      },
+      "kb": {
+        "code": "NOK",
+        "country": "노르웨이",
+        "unit": 1,
+        "rawTitle": "노르웨이(크로네)",
+        "baseRate": 133.16,
+        "cashBuy": 136.48,
+        "cashSell": 129.84,
+        "send": 134.49,
+        "receive": 131.83,
+        "usConvertRate": 0.0999
+      }
+    },
+    "NPR": {
+      "hana": {
+        "code": "NPR",
+        "country": "네팔",
+        "unit": 1,
+        "rawTitle": "네팔 NPR",
+        "baseRate": 8.9,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 9.0,
+        "receive": 8.8,
+        "usConvertRate": 0.0067
+      },
+      "kb": {
+        "code": "NPR",
+        "country": "네팔",
+        "unit": 1,
+        "rawTitle": "네팔(루피)",
+        "baseRate": 8.9,
+        "cashBuy": 8.9,
+        "cashSell": 8.9,
+        "send": 8.98,
+        "receive": 8.82,
+        "usConvertRate": 0.0067
+      }
+    },
+    "NZD": {
+      "hana": {
+        "code": "NZD",
+        "country": "뉴질랜드",
+        "unit": 1,
+        "rawTitle": "뉴질랜드 NZD",
+        "baseRate": 715.82,
+        "cashBuy": 729.92,
+        "cashSell": 701.72,
+        "send": 722.97,
+        "receive": 708.67,
+        "usConvertRate": 0.537
+      },
+      "kb": {
+        "code": "NZD",
+        "country": "뉴질랜드",
+        "unit": 1,
+        "rawTitle": "뉴질랜드(달러)",
+        "baseRate": 715.95,
+        "cashBuy": 730.19,
+        "cashSell": 701.71,
+        "send": 723.1,
+        "receive": 708.8,
+        "usConvertRate": 0.5371
+      }
+    },
+    "OMR": {
+      "hana": {
+        "code": "OMR",
+        "country": "오만",
+        "unit": 1,
+        "rawTitle": "오만 OMR",
+        "baseRate": 3462.34,
+        "cashBuy": 3704.7,
+        "cashSell": 3219.98,
+        "send": 3503.88,
+        "receive": 3420.8,
+        "usConvertRate": 2.5974
+      },
+      "kb": {
+        "code": "OMR",
+        "country": "오만",
+        "unit": 1,
+        "rawTitle": "오만(리얄)",
+        "baseRate": 3462.34,
+        "cashBuy": 3462.34,
+        "cashSell": 3462.34,
+        "send": 3496.96,
+        "receive": 3427.72,
+        "usConvertRate": 2.5974
+      }
+    },
+    "PHP": {
+      "hana": {
+        "code": "PHP",
+        "country": "필리핀",
+        "unit": 1,
+        "rawTitle": "필리핀 PHP",
+        "baseRate": 20.76,
+        "cashBuy": 22.83,
+        "cashSell": 19.06,
+        "send": 20.96,
+        "receive": 20.56,
+        "usConvertRate": 0.0156
+      },
+      "kb": {
+        "code": "PHP",
+        "country": "필리핀",
+        "unit": 1,
+        "rawTitle": "필리핀(페소)",
+        "baseRate": 20.76,
+        "cashBuy": 22.83,
+        "cashSell": 19.31,
+        "send": 20.96,
+        "receive": 20.56,
+        "usConvertRate": 0.0156
+      }
+    },
+    "PKR": {
+      "hana": {
+        "code": "PKR",
+        "country": "파키스탄",
+        "unit": 1,
+        "rawTitle": "파키스탄 PKR",
+        "baseRate": 4.83,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 4.88,
+        "receive": 4.78,
+        "usConvertRate": 0.0036
+      },
+      "kb": {
+        "code": "PKR",
+        "country": "파키스탄",
+        "unit": 1,
+        "rawTitle": "파키스탄(루피)",
+        "baseRate": 4.83,
+        "cashBuy": 5.21,
+        "cashSell": 4.45,
+        "send": 4.87,
+        "receive": 4.79,
+        "usConvertRate": 0.0036
+      }
+    },
+    "PLN": {
+      "hana": {
+        "code": "PLN",
+        "country": "폴란드",
+        "unit": 1,
+        "rawTitle": "폴란드 PLN",
+        "baseRate": 319.7,
+        "cashBuy": 345.27,
+        "cashSell": 294.13,
+        "send": 323.21,
+        "receive": 316.19,
+        "usConvertRate": 0.2398
+      },
+      "kb": {
+        "code": "PLN",
+        "country": "폴란드",
+        "unit": 1,
+        "rawTitle": "폴란드(즈워티)",
+        "baseRate": 319.64,
+        "cashBuy": 345.21,
+        "cashSell": 297.27,
+        "send": 322.83,
+        "receive": 316.45,
+        "usConvertRate": 0.2398
+      }
+    },
+    "QAR": {
+      "hana": {
+        "code": "QAR",
+        "country": "카타르",
+        "unit": 1,
+        "rawTitle": "카타르 QAR",
+        "baseRate": 365.55,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 369.93,
+        "receive": 361.17,
+        "usConvertRate": 0.2742
+      },
+      "kb": {
+        "code": "QAR",
+        "country": "카타르",
+        "unit": 1,
+        "rawTitle": "카타르(리얄)",
+        "baseRate": 365.55,
+        "cashBuy": null,
+        "cashSell": null,
+        "send": null,
+        "receive": null,
+        "usConvertRate": 0.2742
+      }
+    },
+    "RON": {
+      "hana": {
+        "code": "RON",
+        "country": "루마니아",
+        "unit": 1,
+        "rawTitle": "루마니아 RON",
+        "baseRate": 264.77,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 267.68,
+        "receive": 261.86,
+        "usConvertRate": 0.1986
+      },
+      "kb": {
+        "code": "RON",
+        "country": "루마니아",
+        "unit": 1,
+        "rawTitle": "루마니아(레우)",
+        "baseRate": 264.82,
+        "cashBuy": 264.82,
+        "cashSell": 264.82,
+        "send": 267.46,
+        "receive": 262.18,
+        "usConvertRate": 0.1987
+      }
+    },
+    "RUB": {
+      "hana": {
+        "code": "RUB",
+        "country": "러시아",
+        "unit": 1,
+        "rawTitle": "러시아 RUB",
+        "baseRate": 16.06,
+        "cashBuy": 17.58,
+        "cashSell": 13.25,
+        "send": 16.62,
+        "receive": 15.5,
+        "usConvertRate": 0.012
+      },
+      "kb": {
+        "code": "RUB",
+        "country": "러시아",
+        "unit": 1,
+        "rawTitle": "러시아(루블)",
+        "baseRate": 16.26,
+        "cashBuy": 17.56,
+        "cashSell": 14.31,
+        "send": 16.42,
+        "receive": 16.1,
+        "usConvertRate": 0.0122
+      }
+    },
+    "SAR": {
+      "hana": {
+        "code": "SAR",
+        "country": "사우디아라비아",
+        "unit": 1,
+        "rawTitle": "사우디아라비아 SAR",
+        "baseRate": 355.22,
+        "cashBuy": 377.59,
+        "cashSell": 330.71,
+        "send": 358.77,
+        "receive": 351.67,
+        "usConvertRate": 0.2665
+      },
+      "kb": {
+        "code": "SAR",
+        "country": "사우디아라비아",
+        "unit": 1,
+        "rawTitle": "사우디아라비아(리얄)",
+        "baseRate": 355.25,
+        "cashBuy": 373.01,
+        "cashSell": 330.39,
+        "send": 358.8,
+        "receive": 351.7,
+        "usConvertRate": 0.2665
+      }
+    },
+    "SEK": {
+      "hana": {
+        "code": "SEK",
+        "country": "스웨덴",
+        "unit": 1,
+        "rawTitle": "스웨덴 SEK",
+        "baseRate": 126.1,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 127.36,
+        "receive": 124.84,
+        "usConvertRate": 0.0946
+      },
+      "kb": {
+        "code": "SEK",
+        "country": "스웨덴",
+        "unit": 1,
+        "rawTitle": "스웨덴(크로나)",
+        "baseRate": 126.11,
+        "cashBuy": 129.26,
+        "cashSell": 122.96,
+        "send": 127.37,
+        "receive": 124.85,
+        "usConvertRate": 0.0946
+      }
+    },
+    "SGD": {
+      "hana": {
+        "code": "SGD",
+        "country": "싱가포르",
+        "unit": 1,
+        "rawTitle": "싱가포르 SGD",
+        "baseRate": 1024.91,
+        "cashBuy": 1045.3,
+        "cashSell": 1004.52,
+        "send": 1035.15,
+        "receive": 1014.67,
+        "usConvertRate": 0.7689
+      },
+      "kb": {
+        "code": "SGD",
+        "country": "싱가포르",
+        "unit": 1,
+        "rawTitle": "싱가포르(달러)",
+        "baseRate": 1024.91,
+        "cashBuy": 1045.4,
+        "cashSell": 1004.42,
+        "send": 1035.15,
+        "receive": 1014.67,
+        "usConvertRate": 0.7689
+      }
+    },
+    "THB": {
+      "hana": {
+        "code": "THB",
+        "country": "태국",
+        "unit": 1,
+        "rawTitle": "태국 THB",
+        "baseRate": 39.26,
+        "cashBuy": 41.22,
+        "cashSell": 36.91,
+        "send": 39.65,
+        "receive": 38.87,
+        "usConvertRate": 0.0295
+      },
+      "kb": {
+        "code": "THB",
+        "country": "태국",
+        "unit": 1,
+        "rawTitle": "태국(바트)",
+        "baseRate": 39.26,
+        "cashBuy": 41.59,
+        "cashSell": 36.52,
+        "send": 39.65,
+        "receive": 38.87,
+        "usConvertRate": 0.0295
+      }
+    },
+    "TRY": {
+      "hana": {
+        "code": "TRY",
+        "country": "튀르키예",
+        "unit": 1,
+        "rawTitle": "튀르키예 TRY",
+        "baseRate": 25.79,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 26.07,
+        "receive": 25.51,
+        "usConvertRate": 0.0193
+      },
+      "kb": {
+        "code": "TRY",
+        "country": "튀르키예",
+        "unit": 1,
+        "rawTitle": "튀르키예(리라)",
+        "baseRate": 25.78,
+        "cashBuy": 27.84,
+        "cashSell": 23.72,
+        "send": 26.03,
+        "receive": 25.53,
+        "usConvertRate": 0.0193
+      }
+    },
+    "TWD": {
+      "hana": {
+        "code": "TWD",
+        "country": "대만",
+        "unit": 1,
+        "rawTitle": "대만 TWD",
+        "baseRate": 40.29,
+        "cashBuy": 45.56,
+        "cashSell": 36.27,
+        "send": 40.73,
+        "receive": 39.85,
+        "usConvertRate": 0.0302
+      },
+      "kb": {
+        "code": "TWD",
+        "country": "대만",
+        "unit": 1,
+        "rawTitle": "대만(달러)",
+        "baseRate": 40.3,
+        "cashBuy": 43.52,
+        "cashSell": 37.48,
+        "send": 40.7,
+        "receive": 39.9,
+        "usConvertRate": 0.0302
+      }
+    },
+    "TZS": {
+      "hana": {
+        "code": "TZS",
+        "country": "탄자니아",
+        "unit": 1,
+        "rawTitle": "탄자니아 TZS",
+        "baseRate": 0.47,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.47,
+        "receive": 0.47,
+        "usConvertRate": 0.0004
+      },
+      "kb": null
+    },
+    "USD": {
+      "hana": {
+        "code": "USD",
+        "country": "미국",
+        "unit": 1,
+        "rawTitle": "미국 USD",
+        "baseRate": 1333.0,
+        "cashBuy": 1356.32,
+        "cashSell": 1309.68,
+        "send": 1346.0,
+        "receive": 1320.0,
+        "usConvertRate": 1.0
+      },
+      "kb": {
+        "code": "USD",
+        "country": "미국",
+        "unit": 1,
+        "rawTitle": "미국(달러)",
+        "baseRate": 1333.0,
+        "cashBuy": 1356.32,
+        "cashSell": 1309.68,
+        "send": 1345.9,
+        "receive": 1320.1,
+        "usConvertRate": 1.0
+      }
+    },
+    "UZS": {
+      "hana": {
+        "code": "UZS",
+        "country": "우즈베키스탄",
+        "unit": 1,
+        "rawTitle": "우즈베키스탄 UZS",
+        "baseRate": 0.11,
+        "cashBuy": 0.0,
+        "cashSell": 0.0,
+        "send": 0.11,
+        "receive": 0.11,
+        "usConvertRate": 0.0001
+      },
+      "kb": {
+        "code": "UZS",
+        "country": "우즈베키스탄",
+        "unit": 1,
+        "rawTitle": "우즈베키스탄(숨)",
+        "baseRate": 0.11,
+        "cashBuy": 0.11,
+        "cashSell": 0.11,
+        "send": 0.11,
+        "receive": 0.11,
+        "usConvertRate": 0.0001
+      }
+    },
+    "VND": {
+      "hana": {
+        "code": "VND",
+        "country": "베트남",
+        "unit": 100,
+        "rawTitle": "베트남 VND (100)",
+        "baseRate": 5.12,
+        "cashBuy": 5.72,
+        "cashSell": 4.52,
+        "send": 5.17,
+        "receive": 5.07,
+        "usConvertRate": 0.0038
+      },
+      "kb": {
+        "code": "VND",
+        "country": "베트남",
+        "unit": 100,
+        "rawTitle": "베트남(100동)",
+        "baseRate": 5.12,
+        "cashBuy": 5.73,
+        "cashSell": 4.51,
+        "send": 5.17,
+        "receive": 5.07,
+        "usConvertRate": 0.0038
+      }
+    },
+    "ZAR": {
+      "hana": {
+        "code": "ZAR",
+        "country": "남아공화국",
+        "unit": 1,
+        "rawTitle": "남아공화국 ZAR",
+        "baseRate": 74.47,
+        "cashBuy": 80.42,
+        "cashSell": 68.52,
+        "send": 75.36,
+        "receive": 73.58,
+        "usConvertRate": 0.0559
+      },
+      "kb": {
+        "code": "ZAR",
+        "country": "남아프리카공화국",
+        "unit": 1,
+        "rawTitle": "남아프리카공화국(랜드)",
+        "baseRate": 74.49,
+        "cashBuy": 80.44,
+        "cashSell": 68.54,
+        "send": 75.23,
+        "receive": 73.75,
+        "usConvertRate": 0.0559
+      }
+    }
+  },
+  "prevRates": {
     "AED": {
       "hana": {
         "code": "AED",
@@ -1502,1509 +3005,6 @@
         "send": 75.32,
         "receive": 73.84,
         "usConvertRate": 0.056
-      }
-    }
-  },
-  "prevRates": {
-    "AED": {
-      "hana": {
-        "code": "AED",
-        "country": "아랍에미리트공화국",
-        "unit": 1,
-        "rawTitle": "아랍에미리트공화국 AED",
-        "baseRate": 364.85,
-        "cashBuy": 384.91,
-        "cashSell": 339.68,
-        "send": 368.49,
-        "receive": 361.21,
-        "usConvertRate": 0.2723
-      },
-      "kb": {
-        "code": "AED",
-        "country": "아랍에미리트",
-        "unit": 1,
-        "rawTitle": "아랍에미리트(디르함)",
-        "baseRate": 364.52,
-        "cashBuy": 382.74,
-        "cashSell": 339.01,
-        "send": 368.16,
-        "receive": 360.88,
-        "usConvertRate": 0.2723
-      }
-    },
-    "ARS": {
-      "hana": null,
-      "kb": {
-        "code": "ARS",
-        "country": "아르헨티나",
-        "unit": 1,
-        "rawTitle": "아르헨티나(페소)",
-        "baseRate": 0.82,
-        "cashBuy": 0.82,
-        "cashSell": 0.82,
-        "send": 0.82,
-        "receive": 0.82,
-        "usConvertRate": 0.0006
-      }
-    },
-    "AUD": {
-      "hana": {
-        "code": "AUD",
-        "country": "호주",
-        "unit": 1,
-        "rawTitle": "호주 AUD",
-        "baseRate": 872.61,
-        "cashBuy": 889.8,
-        "cashSell": 855.42,
-        "send": 881.33,
-        "receive": 863.89,
-        "usConvertRate": 0.6512
-      },
-      "kb": {
-        "code": "AUD",
-        "country": "호주",
-        "unit": 1,
-        "rawTitle": "호주(달러)",
-        "baseRate": 870.95,
-        "cashBuy": 888.28,
-        "cashSell": 853.62,
-        "send": 879.65,
-        "receive": 862.25,
-        "usConvertRate": 0.6505
-      }
-    },
-    "BDT": {
-      "hana": {
-        "code": "BDT",
-        "country": "방글라데시",
-        "unit": 1,
-        "rawTitle": "방글라데시 BDT",
-        "baseRate": 10.68,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 10.8,
-        "receive": 10.56,
-        "usConvertRate": 0.008
-      },
-      "kb": {
-        "code": "BDT",
-        "country": "방글라데시",
-        "unit": 1,
-        "rawTitle": "방글라데시(타카)",
-        "baseRate": 10.68,
-        "cashBuy": 11.53,
-        "cashSell": 9.83,
-        "send": 10.78,
-        "receive": 10.58,
-        "usConvertRate": 0.008
-      }
-    },
-    "BHD": {
-      "hana": {
-        "code": "BHD",
-        "country": "바레인",
-        "unit": 1,
-        "rawTitle": "바레인 BHD",
-        "baseRate": 3553.91,
-        "cashBuy": 3781.36,
-        "cashSell": 3269.6,
-        "send": 3589.44,
-        "receive": 3518.38,
-        "usConvertRate": 2.6522
-      },
-      "kb": {
-        "code": "BHD",
-        "country": "바레인",
-        "unit": 1,
-        "rawTitle": "바레인(디나르)",
-        "baseRate": 3551.18,
-        "cashBuy": 3764.25,
-        "cashSell": 3267.09,
-        "send": 3586.69,
-        "receive": 3515.67,
-        "usConvertRate": 2.6523
-      }
-    },
-    "BND": {
-      "hana": {
-        "code": "BND",
-        "country": "브루나이",
-        "unit": 1,
-        "rawTitle": "브루나이 BND",
-        "baseRate": 1029.7,
-        "cashBuy": 1070.88,
-        "cashSell": 967.92,
-        "send": 1042.05,
-        "receive": 1017.35,
-        "usConvertRate": 0.7684
-      },
-      "kb": {
-        "code": "BND",
-        "country": "브루나이",
-        "unit": 1,
-        "rawTitle": "브루나이(달러)",
-        "baseRate": 1030.76,
-        "cashBuy": 1071.99,
-        "cashSell": 968.92,
-        "send": 1041.06,
-        "receive": 1020.46,
-        "usConvertRate": 0.7699
-      }
-    },
-    "BRL": {
-      "hana": {
-        "code": "BRL",
-        "country": "브라질",
-        "unit": 1,
-        "rawTitle": "브라질 BRL",
-        "baseRate": 235.88,
-        "cashBuy": 259.93,
-        "cashSell": 212.3,
-        "send": 238.71,
-        "receive": 233.05,
-        "usConvertRate": 0.176
-      },
-      "kb": {
-        "code": "BRL",
-        "country": "브라질",
-        "unit": 1,
-        "rawTitle": "브라질(레알)",
-        "baseRate": 237.01,
-        "cashBuy": 255.97,
-        "cashSell": 218.05,
-        "send": 237.01,
-        "receive": 237.01,
-        "usConvertRate": 0.177
-      }
-    },
-    "CAD": {
-      "hana": {
-        "code": "CAD",
-        "country": "캐나다",
-        "unit": 1,
-        "rawTitle": "캐나다 CAD",
-        "baseRate": 933.57,
-        "cashBuy": 951.96,
-        "cashSell": 915.18,
-        "send": 942.9,
-        "receive": 924.24,
-        "usConvertRate": 0.6967
-      },
-      "kb": {
-        "code": "CAD",
-        "country": "캐나다",
-        "unit": 1,
-        "rawTitle": "캐나다(달러)",
-        "baseRate": 933.03,
-        "cashBuy": 951.59,
-        "cashSell": 914.47,
-        "send": 942.36,
-        "receive": 923.7,
-        "usConvertRate": 0.6969
-      }
-    },
-    "CHF": {
-      "hana": {
-        "code": "CHF",
-        "country": "스위스",
-        "unit": 1,
-        "rawTitle": "스위스 CHF",
-        "baseRate": 1549.13,
-        "cashBuy": 1579.64,
-        "cashSell": 1518.62,
-        "send": 1564.62,
-        "receive": 1533.64,
-        "usConvertRate": 1.1561
-      },
-      "kb": {
-        "code": "CHF",
-        "country": "스위스",
-        "unit": 1,
-        "rawTitle": "스위스(프랑)",
-        "baseRate": 1547.86,
-        "cashBuy": 1578.66,
-        "cashSell": 1517.06,
-        "send": 1563.33,
-        "receive": 1532.39,
-        "usConvertRate": 1.1561
-      }
-    },
-    "CLP": {
-      "hana": {
-        "code": "CLP",
-        "country": "칠레",
-        "unit": 1,
-        "rawTitle": "칠레 CLP",
-        "baseRate": 1.32,
-        "cashBuy": 1.45,
-        "cashSell": 1.19,
-        "send": 1.33,
-        "receive": 1.31,
-        "usConvertRate": 0.001
-      },
-      "kb": {
-        "code": "CLP",
-        "country": "칠레",
-        "unit": 1,
-        "rawTitle": "칠레(페소)",
-        "baseRate": 1.32,
-        "cashBuy": 1.32,
-        "cashSell": 1.32,
-        "send": 1.33,
-        "receive": 1.31,
-        "usConvertRate": 0.001
-      }
-    },
-    "CNY": {
-      "hana": {
-        "code": "CNY",
-        "country": "중국",
-        "unit": 1,
-        "rawTitle": "중국 CNY",
-        "baseRate": 200.53,
-        "cashBuy": 210.55,
-        "cashSell": 190.51,
-        "send": 202.53,
-        "receive": 198.53,
-        "usConvertRate": 0.1496
-      },
-      "kb": {
-        "code": "CNY",
-        "country": "중국",
-        "unit": 1,
-        "rawTitle": "중국(위안)",
-        "baseRate": 200.36,
-        "cashBuy": 212.38,
-        "cashSell": 190.35,
-        "send": 202.36,
-        "receive": 198.36,
-        "usConvertRate": 0.1496
-      }
-    },
-    "COP": {
-      "hana": {
-        "code": "COP",
-        "country": "콜롬비아",
-        "unit": 1,
-        "rawTitle": "콜롬비아 COP",
-        "baseRate": 0.39,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.39,
-        "receive": 0.39,
-        "usConvertRate": 0.0003
-      },
-      "kb": {
-        "code": "COP",
-        "country": "콜롬비아",
-        "unit": 1,
-        "rawTitle": "콜롬비아(페소)",
-        "baseRate": 0.4,
-        "cashBuy": 0.4,
-        "cashSell": 0.4,
-        "send": 0.4,
-        "receive": 0.4,
-        "usConvertRate": 0.0003
-      }
-    },
-    "CZK": {
-      "hana": {
-        "code": "CZK",
-        "country": "체코",
-        "unit": 1,
-        "rawTitle": "체코 CZK",
-        "baseRate": 58.32,
-        "cashBuy": 63.27,
-        "cashSell": 53.08,
-        "send": 58.96,
-        "receive": 57.68,
-        "usConvertRate": 0.0435
-      },
-      "kb": {
-        "code": "CZK",
-        "country": "체코",
-        "unit": 1,
-        "rawTitle": "체코(코루나)",
-        "baseRate": 58.62,
-        "cashBuy": 62.72,
-        "cashSell": 53.35,
-        "send": 59.2,
-        "receive": 58.04,
-        "usConvertRate": 0.0438
-      }
-    },
-    "DKK": {
-      "hana": {
-        "code": "DKK",
-        "country": "덴마크",
-        "unit": 1,
-        "rawTitle": "덴마크 DKK",
-        "baseRate": 191.26,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 193.17,
-        "receive": 189.35,
-        "usConvertRate": 0.1427
-      },
-      "kb": {
-        "code": "DKK",
-        "country": "덴마크",
-        "unit": 1,
-        "rawTitle": "덴마크(크로네)",
-        "baseRate": 191.09,
-        "cashBuy": 195.86,
-        "cashSell": 186.32,
-        "send": 193.0,
-        "receive": 189.18,
-        "usConvertRate": 0.1427
-      }
-    },
-    "DZD": {
-      "hana": {
-        "code": "DZD",
-        "country": "알제리",
-        "unit": 1,
-        "rawTitle": "알제리 DZD",
-        "baseRate": 9.56,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 9.67,
-        "receive": 9.45,
-        "usConvertRate": 0.0071
-      },
-      "kb": null
-    },
-    "EGP": {
-      "hana": {
-        "code": "EGP",
-        "country": "이집트",
-        "unit": 1,
-        "rawTitle": "이집트 EGP",
-        "baseRate": 24.87,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 25.16,
-        "receive": 24.58,
-        "usConvertRate": 0.0186
-      },
-      "kb": {
-        "code": "EGP",
-        "country": "이집트",
-        "unit": 1,
-        "rawTitle": "이집트(파운드)",
-        "baseRate": 24.85,
-        "cashBuy": 26.83,
-        "cashSell": 23.12,
-        "send": 25.09,
-        "receive": 24.61,
-        "usConvertRate": 0.0186
-      }
-    },
-    "ETB": {
-      "hana": {
-        "code": "ETB",
-        "country": "에티오피아",
-        "unit": 1,
-        "rawTitle": "에티오피아 ETB",
-        "baseRate": 8.31,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 8.4,
-        "receive": 8.22,
-        "usConvertRate": 0.0062
-      },
-      "kb": {
-        "code": "ETB",
-        "country": "에티오피아",
-        "unit": 1,
-        "rawTitle": "에티오피아(비르)",
-        "baseRate": 8.26,
-        "cashBuy": 8.26,
-        "cashSell": 8.26,
-        "send": 8.34,
-        "receive": 8.18,
-        "usConvertRate": 0.0062
-      }
-    },
-    "EUR": {
-      "hana": {
-        "code": "EUR",
-        "country": "유럽연합",
-        "unit": 1,
-        "rawTitle": "유로 EUR",
-        "baseRate": 1429.85,
-        "cashBuy": 1458.3,
-        "cashSell": 1401.4,
-        "send": 1444.14,
-        "receive": 1415.56,
-        "usConvertRate": 1.0671
-      },
-      "kb": {
-        "code": "EUR",
-        "country": "유럽연합",
-        "unit": 1,
-        "rawTitle": "유럽연합(유로)",
-        "baseRate": 1428.74,
-        "cashBuy": 1457.02,
-        "cashSell": 1400.46,
-        "send": 1443.02,
-        "receive": 1414.46,
-        "usConvertRate": 1.0671
-      }
-    },
-    "FJD": {
-      "hana": {
-        "code": "FJD",
-        "country": "피지",
-        "unit": 1,
-        "rawTitle": "피지 FJD",
-        "baseRate": 577.47,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 584.39,
-        "receive": 570.55,
-        "usConvertRate": 0.4309
-      },
-      "kb": {
-        "code": "FJD",
-        "country": "피지",
-        "unit": 1,
-        "rawTitle": "피지(달러)",
-        "baseRate": 577.67,
-        "cashBuy": 577.67,
-        "cashSell": 577.67,
-        "send": 583.44,
-        "receive": 571.9,
-        "usConvertRate": 0.4315
-      }
-    },
-    "GBP": {
-      "hana": {
-        "code": "GBP",
-        "country": "영국",
-        "unit": 1,
-        "rawTitle": "영국 GBP",
-        "baseRate": 1711.78,
-        "cashBuy": 1745.5,
-        "cashSell": 1678.06,
-        "send": 1728.89,
-        "receive": 1694.67,
-        "usConvertRate": 1.2774
-      },
-      "kb": {
-        "code": "GBP",
-        "country": "영국",
-        "unit": 1,
-        "rawTitle": "영국(파운드)",
-        "baseRate": 1709.51,
-        "cashBuy": 1743.52,
-        "cashSell": 1675.5,
-        "send": 1726.6,
-        "receive": 1692.42,
-        "usConvertRate": 1.2768
-      }
-    },
-    "HKD": {
-      "hana": {
-        "code": "HKD",
-        "country": "홍콩",
-        "unit": 1,
-        "rawTitle": "홍콩 HKD",
-        "baseRate": 170.95,
-        "cashBuy": 174.31,
-        "cashSell": 167.59,
-        "send": 172.65,
-        "receive": 169.25,
-        "usConvertRate": 0.1276
-      },
-      "kb": {
-        "code": "HKD",
-        "country": "홍콩",
-        "unit": 1,
-        "rawTitle": "홍콩(달러)",
-        "baseRate": 170.82,
-        "cashBuy": 174.21,
-        "cashSell": 167.43,
-        "send": 172.52,
-        "receive": 169.12,
-        "usConvertRate": 0.1276
-      }
-    },
-    "HUF": {
-      "hana": {
-        "code": "HUF",
-        "country": "헝가리",
-        "unit": 1,
-        "rawTitle": "헝가리 HUF",
-        "baseRate": 3.91,
-        "cashBuy": 4.27,
-        "cashSell": 3.6,
-        "send": 3.95,
-        "receive": 3.87,
-        "usConvertRate": 0.0029
-      },
-      "kb": {
-        "code": "HUF",
-        "country": "헝가리",
-        "unit": 1,
-        "rawTitle": "헝가리(포린트)",
-        "baseRate": 3.92,
-        "cashBuy": 4.23,
-        "cashSell": 3.61,
-        "send": 3.95,
-        "receive": 3.89,
-        "usConvertRate": 0.0029
-      }
-    },
-    "IDR": {
-      "hana": {
-        "code": "IDR",
-        "country": "인도네시아",
-        "unit": 100,
-        "rawTitle": "인도네시아 IDR (100)",
-        "baseRate": 7.28,
-        "cashBuy": 8.0,
-        "cashSell": 6.56,
-        "send": 7.35,
-        "receive": 7.21,
-        "usConvertRate": 0.0054
-      },
-      "kb": {
-        "code": "IDR",
-        "country": "인도네시아",
-        "unit": 100,
-        "rawTitle": "인도네시아(100루피아)",
-        "baseRate": 7.26,
-        "cashBuy": 7.84,
-        "cashSell": 6.47,
-        "send": 7.33,
-        "receive": 7.19,
-        "usConvertRate": 0.0054
-      }
-    },
-    "ILS": {
-      "hana": {
-        "code": "ILS",
-        "country": "이스라엘",
-        "unit": 1,
-        "rawTitle": "이스라엘 ILS",
-        "baseRate": 404.08,
-        "cashBuy": 444.48,
-        "cashSell": 371.76,
-        "send": 408.92,
-        "receive": 399.24,
-        "usConvertRate": 0.3016
-      },
-      "kb": {
-        "code": "ILS",
-        "country": "이스라엘",
-        "unit": 1,
-        "rawTitle": "이스라엘(셰켈)",
-        "baseRate": 407.82,
-        "cashBuy": 440.44,
-        "cashSell": 375.2,
-        "send": 411.89,
-        "receive": 403.75,
-        "usConvertRate": 0.3046
-      }
-    },
-    "INR": {
-      "hana": {
-        "code": "INR",
-        "country": "인도",
-        "unit": 1,
-        "rawTitle": "인도 INR",
-        "baseRate": 14.33,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 14.49,
-        "receive": 14.17,
-        "usConvertRate": 0.0107
-      },
-      "kb": {
-        "code": "INR",
-        "country": "인도",
-        "unit": 1,
-        "rawTitle": "인도(루피)",
-        "baseRate": 14.41,
-        "cashBuy": 15.7,
-        "cashSell": 13.12,
-        "send": 14.55,
-        "receive": 14.27,
-        "usConvertRate": 0.0108
-      }
-    },
-    "JOD": {
-      "hana": {
-        "code": "JOD",
-        "country": "요르단",
-        "unit": 1,
-        "rawTitle": "요르단 JOD",
-        "baseRate": 1889.99,
-        "cashBuy": 2058.19,
-        "cashSell": 1738.8,
-        "send": 1912.66,
-        "receive": 1867.32,
-        "usConvertRate": 1.4104
-      },
-      "kb": {
-        "code": "JOD",
-        "country": "요르단",
-        "unit": 1,
-        "rawTitle": "요르단(디나르)",
-        "baseRate": 1888.43,
-        "cashBuy": 1963.96,
-        "cashSell": 1737.36,
-        "send": 1907.31,
-        "receive": 1869.55,
-        "usConvertRate": 1.4104
-      }
-    },
-    "JPY": {
-      "hana": {
-        "code": "JPY",
-        "country": "일본",
-        "unit": 100,
-        "rawTitle": "일본 JPY (100)",
-        "baseRate": 823.45,
-        "cashBuy": 837.86,
-        "cashSell": 809.04,
-        "send": 831.51,
-        "receive": 815.39,
-        "usConvertRate": 0.6145
-      },
-      "kb": {
-        "code": "JPY",
-        "country": "일본",
-        "unit": 100,
-        "rawTitle": "일본(100엔)",
-        "baseRate": 822.88,
-        "cashBuy": 837.28,
-        "cashSell": 808.48,
-        "send": 830.86,
-        "receive": 814.9,
-        "usConvertRate": 0.6146
-      }
-    },
-    "KES": {
-      "hana": {
-        "code": "KES",
-        "country": "케냐",
-        "unit": 1,
-        "rawTitle": "케냐 KES",
-        "baseRate": 10.3,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 10.42,
-        "receive": 10.18,
-        "usConvertRate": 0.0077
-      },
-      "kb": {
-        "code": "KES",
-        "country": "케냐",
-        "unit": 1,
-        "rawTitle": "케냐(실링)",
-        "baseRate": 10.29,
-        "cashBuy": 10.29,
-        "cashSell": 10.29,
-        "send": 10.39,
-        "receive": 10.19,
-        "usConvertRate": 0.0077
-      }
-    },
-    "KHR": {
-      "hana": {
-        "code": "KHR",
-        "country": "캄보디아",
-        "unit": 1,
-        "rawTitle": "캄보디아 KHR",
-        "baseRate": 0.33,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.33,
-        "receive": 0.33,
-        "usConvertRate": 0.0002
-      },
-      "kb": {
-        "code": "KHR",
-        "country": "캄보디아",
-        "unit": 1,
-        "rawTitle": "캄보디아(리엘)",
-        "baseRate": 0.33,
-        "cashBuy": 0.33,
-        "cashSell": 0.33,
-        "send": 0.33,
-        "receive": 0.33,
-        "usConvertRate": 0.0002
-      }
-    },
-    "KWD": {
-      "hana": {
-        "code": "KWD",
-        "country": "쿠웨이트",
-        "unit": 1,
-        "rawTitle": "쿠웨이트 KWD",
-        "baseRate": 4284.57,
-        "cashBuy": 4563.06,
-        "cashSell": 3941.81,
-        "send": 4327.41,
-        "receive": 4241.73,
-        "usConvertRate": 3.1974
-      },
-      "kb": {
-        "code": "KWD",
-        "country": "쿠웨이트",
-        "unit": 1,
-        "rawTitle": "쿠웨이트(디나르)",
-        "baseRate": 4317.64,
-        "cashBuy": 4576.69,
-        "cashSell": 3972.23,
-        "send": 4360.81,
-        "receive": 4274.47,
-        "usConvertRate": 3.2248
-      }
-    },
-    "KZT": {
-      "hana": {
-        "code": "KZT",
-        "country": "카자흐스탄",
-        "unit": 1,
-        "rawTitle": "카자흐스탄 KZT",
-        "baseRate": 2.94,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 2.97,
-        "receive": 2.91,
-        "usConvertRate": 0.0022
-      },
-      "kb": {
-        "code": "KZT",
-        "country": "카자흐스탄",
-        "unit": 1,
-        "rawTitle": "카자흐스탄(텡게)",
-        "baseRate": 2.94,
-        "cashBuy": 3.29,
-        "cashSell": 2.59,
-        "send": 2.96,
-        "receive": 2.92,
-        "usConvertRate": 0.0022
-      }
-    },
-    "LKR": {
-      "hana": {
-        "code": "LKR",
-        "country": "스리랑카",
-        "unit": 1,
-        "rawTitle": "스리랑카 LKR",
-        "baseRate": 4.01,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 4.05,
-        "receive": 3.97,
-        "usConvertRate": 0.003
-      },
-      "kb": {
-        "code": "LKR",
-        "country": "스리랑카",
-        "unit": 1,
-        "rawTitle": "스리랑카(루피)",
-        "baseRate": 4.01,
-        "cashBuy": 4.01,
-        "cashSell": 4.01,
-        "send": 4.05,
-        "receive": 3.97,
-        "usConvertRate": 0.003
-      }
-    },
-    "LYD": {
-      "hana": {
-        "code": "LYD",
-        "country": "리비아",
-        "unit": 1,
-        "rawTitle": "리비아 LYD",
-        "baseRate": 205.63,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 208.09,
-        "receive": 203.17,
-        "usConvertRate": 0.1535
-      },
-      "kb": {
-        "code": "LYD",
-        "country": "리비아",
-        "unit": 1,
-        "rawTitle": "리비아(디나르)",
-        "baseRate": 204.9,
-        "cashBuy": 204.9,
-        "cashSell": 204.9,
-        "send": 206.94,
-        "receive": 202.86,
-        "usConvertRate": 0.153
-      }
-    },
-    "MMK": {
-      "hana": {
-        "code": "MMK",
-        "country": "미얀마",
-        "unit": 1,
-        "rawTitle": "미얀마 MMK",
-        "baseRate": 0.64,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.64,
-        "receive": 0.64,
-        "usConvertRate": 0.0005
-      },
-      "kb": {
-        "code": "MMK",
-        "country": "미얀마",
-        "unit": 1,
-        "rawTitle": "미얀마(짯)",
-        "baseRate": 0.64,
-        "cashBuy": 0.64,
-        "cashSell": 0.64,
-        "send": 0.64,
-        "receive": 0.64,
-        "usConvertRate": 0.0005
-      }
-    },
-    "MNT": {
-      "hana": {
-        "code": "MNT",
-        "country": "몽골",
-        "unit": 1,
-        "rawTitle": "몽골 MNT",
-        "baseRate": 0.37,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.37,
-        "receive": 0.37,
-        "usConvertRate": 0.0003
-      },
-      "kb": {
-        "code": "MNT",
-        "country": "몽골",
-        "unit": 1,
-        "rawTitle": "몽골(투그릭)",
-        "baseRate": 0.37,
-        "cashBuy": null,
-        "cashSell": null,
-        "send": null,
-        "receive": null,
-        "usConvertRate": 0.0003
-      }
-    },
-    "MOP": {
-      "hana": {
-        "code": "MOP",
-        "country": "마카오",
-        "unit": 1,
-        "rawTitle": "마카오 MOP",
-        "baseRate": 165.91,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 167.9,
-        "receive": 163.92,
-        "usConvertRate": 0.1238
-      },
-      "kb": {
-        "code": "MOP",
-        "country": "마카오",
-        "unit": 1,
-        "rawTitle": "마카오(파타카)",
-        "baseRate": 165.73,
-        "cashBuy": 165.73,
-        "cashSell": 165.73,
-        "send": 167.38,
-        "receive": 164.08,
-        "usConvertRate": 0.1238
-      }
-    },
-    "MXN": {
-      "hana": {
-        "code": "MXN",
-        "country": "멕시코",
-        "unit": 1,
-        "rawTitle": "멕시코 MXN",
-        "baseRate": 67.34,
-        "cashBuy": 74.41,
-        "cashSell": 60.27,
-        "send": 68.01,
-        "receive": 66.67,
-        "usConvertRate": 0.0503
-      },
-      "kb": {
-        "code": "MXN",
-        "country": "멕시코",
-        "unit": 1,
-        "rawTitle": "멕시코(페소)",
-        "baseRate": 67.43,
-        "cashBuy": 72.82,
-        "cashSell": 62.04,
-        "send": 68.1,
-        "receive": 66.76,
-        "usConvertRate": 0.0504
-      }
-    },
-    "MYR": {
-      "hana": {
-        "code": "MYR",
-        "country": "말레이시아",
-        "unit": 1,
-        "rawTitle": "말레이시아 MYR",
-        "baseRate": 321.54,
-        "cashBuy": 345.33,
-        "cashSell": 297.75,
-        "send": 324.75,
-        "receive": 318.33,
-        "usConvertRate": 0.24
-      },
-      "kb": {
-        "code": "MYR",
-        "country": "말레이시아",
-        "unit": 1,
-        "rawTitle": "말레이시아(링깃)",
-        "baseRate": 321.27,
-        "cashBuy": 340.54,
-        "cashSell": 295.57,
-        "send": 324.48,
-        "receive": 318.06,
-        "usConvertRate": 0.24
-      }
-    },
-    "NOK": {
-      "hana": {
-        "code": "NOK",
-        "country": "노르웨이",
-        "unit": 1,
-        "rawTitle": "노르웨이 NOK",
-        "baseRate": 134.81,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 136.15,
-        "receive": 133.47,
-        "usConvertRate": 0.1006
-      },
-      "kb": {
-        "code": "NOK",
-        "country": "노르웨이",
-        "unit": 1,
-        "rawTitle": "노르웨이(크로네)",
-        "baseRate": 134.43,
-        "cashBuy": 137.79,
-        "cashSell": 131.07,
-        "send": 135.77,
-        "receive": 133.09,
-        "usConvertRate": 0.1004
-      }
-    },
-    "NPR": {
-      "hana": {
-        "code": "NPR",
-        "country": "네팔",
-        "unit": 1,
-        "rawTitle": "네팔 NPR",
-        "baseRate": 8.96,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 9.06,
-        "receive": 8.86,
-        "usConvertRate": 0.0067
-      },
-      "kb": {
-        "code": "NPR",
-        "country": "네팔",
-        "unit": 1,
-        "rawTitle": "네팔(루피)",
-        "baseRate": 9.0,
-        "cashBuy": 9.0,
-        "cashSell": 9.0,
-        "send": 9.09,
-        "receive": 8.91,
-        "usConvertRate": 0.0067
-      }
-    },
-    "NZD": {
-      "hana": {
-        "code": "NZD",
-        "country": "뉴질랜드",
-        "unit": 1,
-        "rawTitle": "뉴질랜드 NZD",
-        "baseRate": 720.72,
-        "cashBuy": 734.91,
-        "cashSell": 706.53,
-        "send": 727.92,
-        "receive": 713.52,
-        "usConvertRate": 0.5379
-      },
-      "kb": {
-        "code": "NZD",
-        "country": "뉴질랜드",
-        "unit": 1,
-        "rawTitle": "뉴질랜드(달러)",
-        "baseRate": 720.06,
-        "cashBuy": 734.38,
-        "cashSell": 705.74,
-        "send": 727.26,
-        "receive": 712.86,
-        "usConvertRate": 0.5378
-      }
-    },
-    "OMR": {
-      "hana": {
-        "code": "OMR",
-        "country": "오만",
-        "unit": 1,
-        "rawTitle": "오만 OMR",
-        "baseRate": 3480.52,
-        "cashBuy": 3724.15,
-        "cashSell": 3236.89,
-        "send": 3522.28,
-        "receive": 3438.76,
-        "usConvertRate": 2.5974
-      },
-      "kb": {
-        "code": "OMR",
-        "country": "오만",
-        "unit": 1,
-        "rawTitle": "오만(리얄)",
-        "baseRate": 3477.66,
-        "cashBuy": 3477.66,
-        "cashSell": 3477.66,
-        "send": 3512.43,
-        "receive": 3442.89,
-        "usConvertRate": 2.5974
-      }
-    },
-    "PHP": {
-      "hana": {
-        "code": "PHP",
-        "country": "필리핀",
-        "unit": 1,
-        "rawTitle": "필리핀 PHP",
-        "baseRate": 20.85,
-        "cashBuy": 22.93,
-        "cashSell": 19.15,
-        "send": 21.05,
-        "receive": 20.65,
-        "usConvertRate": 0.0156
-      },
-      "kb": {
-        "code": "PHP",
-        "country": "필리핀",
-        "unit": 1,
-        "rawTitle": "필리핀(페소)",
-        "baseRate": 20.77,
-        "cashBuy": 22.84,
-        "cashSell": 19.32,
-        "send": 20.97,
-        "receive": 20.57,
-        "usConvertRate": 0.0155
-      }
-    },
-    "PKR": {
-      "hana": {
-        "code": "PKR",
-        "country": "파키스탄",
-        "unit": 1,
-        "rawTitle": "파키스탄 PKR",
-        "baseRate": 4.85,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 4.9,
-        "receive": 4.8,
-        "usConvertRate": 0.0036
-      },
-      "kb": {
-        "code": "PKR",
-        "country": "파키스탄",
-        "unit": 1,
-        "rawTitle": "파키스탄(루피)",
-        "baseRate": 4.84,
-        "cashBuy": 5.22,
-        "cashSell": 4.46,
-        "send": 4.88,
-        "receive": 4.8,
-        "usConvertRate": 0.0036
-      }
-    },
-    "PLN": {
-      "hana": {
-        "code": "PLN",
-        "country": "폴란드",
-        "unit": 1,
-        "rawTitle": "폴란드 PLN",
-        "baseRate": 322.57,
-        "cashBuy": 348.37,
-        "cashSell": 296.77,
-        "send": 326.11,
-        "receive": 319.03,
-        "usConvertRate": 0.2407
-      },
-      "kb": {
-        "code": "PLN",
-        "country": "폴란드",
-        "unit": 1,
-        "rawTitle": "폴란드(즈워티)",
-        "baseRate": 322.01,
-        "cashBuy": 347.77,
-        "cashSell": 299.47,
-        "send": 325.23,
-        "receive": 318.79,
-        "usConvertRate": 0.2405
-      }
-    },
-    "QAR": {
-      "hana": {
-        "code": "QAR",
-        "country": "카타르",
-        "unit": 1,
-        "rawTitle": "카타르 QAR",
-        "baseRate": 367.56,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 371.97,
-        "receive": 363.15,
-        "usConvertRate": 0.2743
-      },
-      "kb": {
-        "code": "QAR",
-        "country": "카타르",
-        "unit": 1,
-        "rawTitle": "카타르(리얄)",
-        "baseRate": 367.33,
-        "cashBuy": null,
-        "cashSell": null,
-        "send": null,
-        "receive": null,
-        "usConvertRate": 0.2744
-      }
-    },
-    "RON": {
-      "hana": {
-        "code": "RON",
-        "country": "루마니아",
-        "unit": 1,
-        "rawTitle": "루마니아 RON",
-        "baseRate": 267.27,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 270.2,
-        "receive": 264.34,
-        "usConvertRate": 0.1995
-      },
-      "kb": {
-        "code": "RON",
-        "country": "루마니아",
-        "unit": 1,
-        "rawTitle": "루마니아(레우)",
-        "baseRate": 267.84,
-        "cashBuy": 267.84,
-        "cashSell": 267.84,
-        "send": 270.51,
-        "receive": 265.17,
-        "usConvertRate": 0.2
-      }
-    },
-    "RUB": {
-      "hana": {
-        "code": "RUB",
-        "country": "러시아",
-        "unit": 1,
-        "rawTitle": "러시아 RUB",
-        "baseRate": 16.34,
-        "cashBuy": 17.89,
-        "cashSell": 13.49,
-        "send": 16.91,
-        "receive": 15.77,
-        "usConvertRate": 0.0122
-      },
-      "kb": {
-        "code": "RUB",
-        "country": "러시아",
-        "unit": 1,
-        "rawTitle": "러시아(루블)",
-        "baseRate": 16.33,
-        "cashBuy": 17.63,
-        "cashSell": 14.38,
-        "send": 16.49,
-        "receive": 16.17,
-        "usConvertRate": 0.0122
-      }
-    },
-    "SAR": {
-      "hana": {
-        "code": "SAR",
-        "country": "사우디아라비아",
-        "unit": 1,
-        "rawTitle": "사우디아라비아 SAR",
-        "baseRate": 357.02,
-        "cashBuy": 379.51,
-        "cashSell": 332.39,
-        "send": 360.59,
-        "receive": 353.45,
-        "usConvertRate": 0.2664
-      },
-      "kb": {
-        "code": "SAR",
-        "country": "사우디아라비아",
-        "unit": 1,
-        "rawTitle": "사우디아라비아(리얄)",
-        "baseRate": 356.73,
-        "cashBuy": 374.56,
-        "cashSell": 331.76,
-        "send": 360.29,
-        "receive": 353.17,
-        "usConvertRate": 0.2664
-      }
-    },
-    "SEK": {
-      "hana": {
-        "code": "SEK",
-        "country": "스웨덴",
-        "unit": 1,
-        "rawTitle": "스웨덴 SEK",
-        "baseRate": 127.54,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 128.81,
-        "receive": 126.27,
-        "usConvertRate": 0.0952
-      },
-      "kb": {
-        "code": "SEK",
-        "country": "스웨덴",
-        "unit": 1,
-        "rawTitle": "스웨덴(크로나)",
-        "baseRate": 127.29,
-        "cashBuy": 130.47,
-        "cashSell": 124.11,
-        "send": 128.56,
-        "receive": 126.02,
-        "usConvertRate": 0.0951
-      }
-    },
-    "SGD": {
-      "hana": {
-        "code": "SGD",
-        "country": "싱가포르",
-        "unit": 1,
-        "rawTitle": "싱가포르 SGD",
-        "baseRate": 1029.7,
-        "cashBuy": 1050.19,
-        "cashSell": 1009.21,
-        "send": 1039.99,
-        "receive": 1019.41,
-        "usConvertRate": 0.7684
-      },
-      "kb": {
-        "code": "SGD",
-        "country": "싱가포르",
-        "unit": 1,
-        "rawTitle": "싱가포르(달러)",
-        "baseRate": 1028.82,
-        "cashBuy": 1049.39,
-        "cashSell": 1008.25,
-        "send": 1039.1,
-        "receive": 1018.54,
-        "usConvertRate": 0.7684
-      }
-    },
-    "THB": {
-      "hana": {
-        "code": "THB",
-        "country": "태국",
-        "unit": 1,
-        "rawTitle": "태국 THB",
-        "baseRate": 39.37,
-        "cashBuy": 41.33,
-        "cashSell": 37.01,
-        "send": 39.76,
-        "receive": 38.98,
-        "usConvertRate": 0.0294
-      },
-      "kb": {
-        "code": "THB",
-        "country": "태국",
-        "unit": 1,
-        "rawTitle": "태국(바트)",
-        "baseRate": 39.3,
-        "cashBuy": 41.64,
-        "cashSell": 36.55,
-        "send": 39.69,
-        "receive": 38.91,
-        "usConvertRate": 0.0294
-      }
-    },
-    "TRY": {
-      "hana": {
-        "code": "TRY",
-        "country": "튀르키예",
-        "unit": 1,
-        "rawTitle": "튀르키예 TRY",
-        "baseRate": 25.95,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 26.23,
-        "receive": 25.67,
-        "usConvertRate": 0.0194
-      },
-      "kb": {
-        "code": "TRY",
-        "country": "튀르키예",
-        "unit": 1,
-        "rawTitle": "튀르키예(리라)",
-        "baseRate": 25.93,
-        "cashBuy": 28.0,
-        "cashSell": 23.86,
-        "send": 26.18,
-        "receive": 25.68,
-        "usConvertRate": 0.0194
-      }
-    },
-    "TWD": {
-      "hana": {
-        "code": "TWD",
-        "country": "대만",
-        "unit": 1,
-        "rawTitle": "대만 TWD",
-        "baseRate": 40.52,
-        "cashBuy": 45.82,
-        "cashSell": 36.47,
-        "send": 40.96,
-        "receive": 40.08,
-        "usConvertRate": 0.0302
-      },
-      "kb": {
-        "code": "TWD",
-        "country": "대만",
-        "unit": 1,
-        "rawTitle": "대만(달러)",
-        "baseRate": 40.47,
-        "cashBuy": 43.7,
-        "cashSell": 37.64,
-        "send": 40.87,
-        "receive": 40.07,
-        "usConvertRate": 0.0302
-      }
-    },
-    "TZS": {
-      "hana": {
-        "code": "TZS",
-        "country": "탄자니아",
-        "unit": 1,
-        "rawTitle": "탄자니아 TZS",
-        "baseRate": 0.48,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.48,
-        "receive": 0.48,
-        "usConvertRate": 0.0004
-      },
-      "kb": null
-    },
-    "USD": {
-      "hana": {
-        "code": "USD",
-        "country": "미국",
-        "unit": 1,
-        "rawTitle": "미국 USD",
-        "baseRate": 1340.0,
-        "cashBuy": 1363.45,
-        "cashSell": 1316.55,
-        "send": 1353.1,
-        "receive": 1326.9,
-        "usConvertRate": 1.0
-      },
-      "kb": {
-        "code": "USD",
-        "country": "미국",
-        "unit": 1,
-        "rawTitle": "미국(달러)",
-        "baseRate": 1338.9,
-        "cashBuy": 1362.33,
-        "cashSell": 1315.47,
-        "send": 1351.8,
-        "receive": 1326.0,
-        "usConvertRate": 1.0
-      }
-    },
-    "UZS": {
-      "hana": {
-        "code": "UZS",
-        "country": "우즈베키스탄",
-        "unit": 1,
-        "rawTitle": "우즈베키스탄 UZS",
-        "baseRate": 0.11,
-        "cashBuy": 0.0,
-        "cashSell": 0.0,
-        "send": 0.11,
-        "receive": 0.11,
-        "usConvertRate": 0.0001
-      },
-      "kb": {
-        "code": "UZS",
-        "country": "우즈베키스탄",
-        "unit": 1,
-        "rawTitle": "우즈베키스탄(숨)",
-        "baseRate": 0.11,
-        "cashBuy": 0.11,
-        "cashSell": 0.11,
-        "send": 0.11,
-        "receive": 0.11,
-        "usConvertRate": 0.0001
-      }
-    },
-    "VND": {
-      "hana": {
-        "code": "VND",
-        "country": "베트남",
-        "unit": 100,
-        "rawTitle": "베트남 VND (100)",
-        "baseRate": 5.17,
-        "cashBuy": 5.78,
-        "cashSell": 4.56,
-        "send": 5.22,
-        "receive": 5.12,
-        "usConvertRate": 0.0039
-      },
-      "kb": {
-        "code": "VND",
-        "country": "베트남",
-        "unit": 100,
-        "rawTitle": "베트남(100동)",
-        "baseRate": 5.15,
-        "cashBuy": 5.76,
-        "cashSell": 4.54,
-        "send": 5.2,
-        "receive": 5.1,
-        "usConvertRate": 0.0038
-      }
-    },
-    "ZAR": {
-      "hana": {
-        "code": "ZAR",
-        "country": "남아공화국",
-        "unit": 1,
-        "rawTitle": "남아공화국 ZAR",
-        "baseRate": 75.1,
-        "cashBuy": 81.1,
-        "cashSell": 69.1,
-        "send": 76.0,
-        "receive": 74.2,
-        "usConvertRate": 0.056
-      },
-      "kb": {
-        "code": "ZAR",
-        "country": "남아프리카공화국",
-        "unit": 1,
-        "rawTitle": "남아프리카공화국(랜드)",
-        "baseRate": 75.48,
-        "cashBuy": 81.51,
-        "cashSell": 69.45,
-        "send": 76.23,
-        "receive": 74.73,
-        "usConvertRate": 0.0564
       }
     }
   }
